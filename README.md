@@ -20,3 +20,4 @@ In a large and complex topology configured manually with static routes:
 - **Optimization & Scalability:** Route Summarization / Route Aggregation
 - **Verification & Troubleshooting:** Routing table inspection and end-to-end reachability testing
 - **Simulation Tool:** Cisco Packet Tracer
+  ![image](image.png)
