@@ -21,5 +21,4 @@ In a large and complex topology configured manually with static routes:
 - **Verification & Troubleshooting:** Routing table inspection and end-to-end reachability testing
 - **Simulation Tool:** Cisco Packet Tracer
   ![image](image.png)
-  ## Configuration
-  [view configuration](static routing next hop sum default route configuration)
+  - **Router Configurations:** [`static routing next hop sum and deafult route configuration.txt`](static routing next hop sum and deafult route configuration.txt)
