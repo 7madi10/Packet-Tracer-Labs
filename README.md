@@ -1,4 +1,4 @@
-# Packet-Tracer-Labs
+# Static routing by next-hop IP summarization and default route Packet-Tracer-Lab
 Cisco Packet Tracer Network Topologies and Labs
 ### Lab 4: Static Routing (Next-Hop IP) & Route Summarization
 
